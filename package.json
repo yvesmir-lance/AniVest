@@ -2,7 +2,7 @@
   "name": "anivest-landing-page",
   "version": "1.0.0",
   "private": true,
-  "description": "A fast, responsive static landing page for AniVest, bulk produce ordering for Zamboanga City public institutions.",
+  "description": "A fast, responsive static landing page for AniVest, bulk produce ordering for Zamboanga City state universities.",
   "scripts": {
     "dev": "npx --yes serve . -l 3000",
     "start": "npx --yes serve . -l 3000",

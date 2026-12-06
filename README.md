@@ -113,7 +113,7 @@ Wadhwani Foundation by WMSU students in Zamboanga City.
   Fast Logistics, “Agro-logistics in the Philippines.”
 - Market sizing: Ken Research and Mordor Intelligence (2026), using the deck's
   assumptions — Zamboanga City is about 0.9% of Philippine produce demand and
-  Sagip Saka-eligible public institutions are about 10% of that.
+  Sagip Saka-eligible state universities are about 10% of that.
 - Validation: five stakeholder interviews and prototype feedback from the deck.
 
 Review and refresh these figures before using the page publicly. The market
