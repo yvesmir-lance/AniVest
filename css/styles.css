@@ -43,6 +43,8 @@
 
 html {
   scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 body {
@@ -53,6 +55,7 @@ body {
   font-size: 16px;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
   text-rendering: optimizeLegibility;
   overflow-x: clip;
 }
@@ -269,6 +272,7 @@ button {
   position: sticky;
   top: 0;
   z-index: 50;
+  padding-top: env(safe-area-inset-top, 0px);
   background: rgba(12, 38, 24, 0.9);
   color: var(--cream);
   border-bottom: 1px solid rgba(246, 248, 239, 0.08);
@@ -1512,6 +1516,7 @@ button {
 /* Footer */
 .site-footer {
   padding-block: 3.5rem 2rem;
+  padding-bottom: calc(2rem + env(safe-area-inset-bottom, 0px));
   background: var(--forest-950);
   border-top: 1px solid rgba(216, 245, 176, 0.2);
   color: var(--cream);
@@ -1766,6 +1771,7 @@ html.js-ready [data-reveal].is-visible {
 
   .btn-nav {
     width: 100%;
+    min-height: 46px;
   }
 
   .footer-inner {
@@ -1860,6 +1866,23 @@ html.js-ready [data-reveal].is-visible {
 
   .validation-list li {
     font-size: 0.74rem;
+  }
+
+  .preview-header {
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  .preview-header h4 {
+    font-size: 1.2rem;
+  }
+
+  .preview-tag {
+    align-self: flex-start;
+  }
+
+  .stage-bar {
+    padding: 0.75rem 1rem;
   }
 
   .quote-card {
