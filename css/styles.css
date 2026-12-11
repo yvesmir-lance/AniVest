@@ -853,7 +853,8 @@ button {
 
 .problem-card h3,
 .solution-card h3,
-.step h3 {
+.step-title {
+  display: block;
   margin-bottom: 0.4rem;
   font-size: 1.04rem;
   font-weight: 750;
@@ -862,7 +863,8 @@ button {
 
 .problem-card p,
 .solution-card p,
-.step p {
+.step-desc {
+  display: block;
   color: var(--muted);
   font-size: 0.92rem;
   line-height: 1.58;
