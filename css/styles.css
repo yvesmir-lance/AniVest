@@ -314,28 +314,14 @@ button {
 }
 
 .brand-mark {
+  display: block;
   flex: none;
+  border-radius: 50%;
   transition: transform 0.35s var(--ease-out-expo);
 }
 
 .brand:hover .brand-mark {
   transform: rotate(-6deg) scale(1.04);
-}
-
-.brand-mark .mark-bg {
-  fill: var(--lime);
-}
-
-.brand-mark .mark-leaf {
-  fill: var(--forest-900);
-}
-
-.brand-mark .mark-vein {
-  stroke: var(--lime);
-}
-
-.brand-mark .mark-dot {
-  fill: var(--forest-900);
 }
 
 .primary-nav {

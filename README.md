@@ -18,7 +18,9 @@ landing-page/
 │   ├── launch.json          # Chrome debug config
 │   └── settings.json        # Workspace formatting + Live Server port
 ├── assets/
-│   ├── favicon.svg
+│   ├── anivest-logo.png     # Circular AniVest brand logo
+│   ├── favicon.png          # 64x64 browser icon
+│   ├── favicon.svg          # Legacy icon (unused)
 │   ├── hero-field.jpg       # Blurred hero background image
 │   └── og-image.png         # 1200x630 social share image
 ├── css/
@@ -98,7 +100,8 @@ No environment variables are required.
 - **Social preview** — replace `assets/og-image.png` (keep it 1200×630). After
   deploy, update the relative `/assets/og-image.png` meta URLs in `index.html` to
   absolute URLs on your domain for the best social-platform support.
-- **Favicon** — replace `assets/favicon.svg`.
+- **Logo and favicon** — the site uses `assets/anivest-logo.png` in the header
+  and footer. Replace it and `assets/favicon.png` to update the brand mark.
 - **Hero background** — replace `assets/hero-field.jpg`. The image is blurred and
   softened with a cream overlay in `css/styles.css`; adjust the blur and overlay
   opacity there.
